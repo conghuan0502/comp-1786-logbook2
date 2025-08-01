@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Task Manager</string>
+
+    <!-- General -->
+    <string name="add">Add</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="ok">OK</string>
+
+    <!-- Task Management -->
+    <string name="add_task">Add Task</string>
+    <string name="edit_task">Edit Task</string>
+    <string name="delete_task">Delete Task</string>
+    <string name="task_name">Task name</string>
+    <string name="add_new_task">Add New Task</string>
+
+    <!-- Messages -->
+    <string name="task_added">Task added successfully</string>
+    <string name="task_updated">Task updated successfully</string>
+    <string name="task_deleted">Task deleted successfully</string>
+    <string name="enter_task_name">Please enter a task name</string>
+    <string name="delete_confirmation">Are you sure you want to delete this task?</string>
+
+    <!-- Empty State -->
+    <string name="empty_task_list">No tasks yet</string>
+    <string name="empty_task_subtitle">Tap the + button to add your first task</string>
+
+    <!-- Content Descriptions -->
+    <string name="add_task_button">Add new task</string>
+    <string name="task_options">Task options</string>
+</resources>
